@@ -4,7 +4,7 @@ export const SITE = {
   email: 'thoeurnseyhat@gmail.com',
   phone: '+855 99 649 877',
   location: 'Phnom Penh, Cambodia',
-  resumeUrl: '/thoeurn_seyhat_cv.pdf',
+  resumeUrl: '/Seyhat_Thoeurn_Resume.pdf',
   github: 'https://github.com/SeyTzy',
   linkedin: 'https://www.linkedin.com/in/thoeurn-seyhat-19123a402/?trk=public-profile-join-page',
   facebook: 'https://web.facebook.com/sey.hat.199157',
@@ -28,5 +28,5 @@ export const SOCIALS = [
 ] as const
 
 export const openCV = () => {
-  window.open('/thoeurn_seyhat_cv.pdf', '_blank');
+  window.open('/Seyhat_Thoeurn_Resume.pdf', '_blank');
 };

@@ -7,7 +7,7 @@ import { useTyping } from '@/hooks/useTyping'
 import { wordReveal } from '@/animations/variants'
 import { SITE } from '@/constants/site'
 
-const ROLES = ['Fullstack Web Developer','Networking', 'UX/UI Designer', 'ASP.NET Core Developer', 'Graphic Designer']
+const ROLES = ['Full-Stack Developer', 'IT Support', 'Networking Engineer', 'UX/UI Designer', 'Graphic Designer']
 
 function HeroImage() {
   return (
