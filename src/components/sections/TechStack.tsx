@@ -38,13 +38,11 @@ export function TechStack() {
         description="The technologies I reach for daily to build fast, reliable and beautiful software."
       />
 
-      <div className="relative" aria-label="Technology marquee">
-        <div className="space-y-4">
+      <div className="marquee-mask relative" aria-label="Technology marquee">
+        <div className="space-y-4 py-1">
           <MarqueeRow />
           <MarqueeRow reverse />
         </div>
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-bg sm:w-32" aria-hidden="true" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 bg-bg sm:w-32" aria-hidden="true" />
       </div>
     </Section>
   )

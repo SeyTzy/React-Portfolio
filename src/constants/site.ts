@@ -5,7 +5,7 @@ export const SITE = {
   phone: '+855 99 649 877',
   location: 'Phnom Penh, Cambodia',
   resumeUrl: '/Seyhat_Thoeurn_Resume.pdf',
-  github: 'https://github.com/SeyTzy',
+  github: 'https://github.com/SeyTzy?tab=repositories',
   linkedin: 'https://www.linkedin.com/in/thoeurn-seyhat-19123a402/?trk=public-profile-join-page',
   facebook: 'https://web.facebook.com/sey.hat.199157',
 } as const

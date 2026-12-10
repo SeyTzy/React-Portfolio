@@ -2,9 +2,19 @@ import type { Project } from '@/types'
 
 export const projects: Project[] = [
   {
+    title: 'Story World',
+    description:
+      'A modern web application for storytelling and creative writing reading donghua and manhwa.',
+    image: '/projects/story_world.png',
+    categories: ['Full Stack'],
+    technologies: ['React', 'TypeScript', 'Node.js', 'Express.js', 'Tailwind CSS'],
+    liveUrl: 'https://www.storyworld.space',
+    githubUrl: 'https://github.com/SeyTzy/StoryWorld'
+  },
+  {
     title: 'Pizza Website',
     description:
-      'A modern ecommerce experience for mobile devices featuring product catalog, cart, checkout flow and admin inventory panel.',
+      'A modern web application for a pizza restaurant, featuring menu browsing, online ordering, and a responsive design for an optimal user experience.',
     image: '/projects/pizza_web.png',
     categories: ['React'],
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'GSAP'],
@@ -14,32 +24,32 @@ export const projects: Project[] = [
    {
     title: 'E-commerce Platform',
     description:
-      'A modern ecommerce experience for mobile devices featuring product catalog, cart, checkout flow and admin inventory panel.',
+      'A modern web application for e-commerce, featuring product browsing, shopping cart, and a seamless checkout experience.',
     image: '/projects/ecomerc.png',
     categories: ['React'],
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'GSAP'],
-    liveUrl: 'https://e-commerce-platform-3kcb9m8eo-seytzys-projects.vercel.app',
+    liveUrl: 'https://e-commerce-platform-orpin-sigma.vercel.app',
     githubUrl: 'https://github.com/SeyTzy/E-commerce-Platform',
   },
 
   {
     title: 'MegaMart E-commerce',
     description:
-      'A modern ecommerce experience for mobile devices featuring product catalog, cart, checkout flow and admin inventory panel.',
+      'A modern web application for a mega mart e-commerce platform, featuring product browsing, shopping cart, and a seamless checkout experience.',
     image: '/projects/mega_mart.png',
     categories: ['Angular'],
     technologies: ['Angular', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Rest API'],
-    liveUrl: 'https://web-final2-vyn2svycc-seytzys-projects.verel.app',
+    liveUrl: 'https://web-final2-zeta.vercel.app',
     githubUrl: 'https://github.com/SeyTzy/Web-Final2',
   },
   {
     title: 'Phone Shop',
     description:
-      'A modern ecommerce experience for mobile devices featuring product catalog, cart, checkout flow and admin inventory panel.',
+      'A modern web application for a phone shop, featuring product browsing, shopping cart, and a seamless checkout experience.',
     image: '/projects/phon_shop.png',
     categories: ['Angular'],
     technologies: ['Angular', 'TypeScript', 'Tailwind CSS', 'Firebase'],
-    liveUrl: 'https://angular-mobile-shop-5vjrzntjy-seytzys-projects.vercel.app',
+    liveUrl: 'https://angular-mobile-shop.vercel.app',
     githubUrl: 'https://github.com/SeyTzy/Angular-mobile-shop',
     featured: true,
   },

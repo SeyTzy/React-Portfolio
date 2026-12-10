@@ -122,7 +122,7 @@ export function Hero() {
             <MagneticButton
               href={SITE.resumeUrl}
               target="_blank"
-              className="bg-primary text-white shadow-xl shadow-primary/30 hover:shadow-2xl hover:shadow-primary/40"
+              className="glass text-body shadow-lg shadow-black/5 hover:border-primary/50 hover:text-primary hover:shadow-primary/15"
             >
               View CV <FiDownload />
             </MagneticButton>
